@@ -40,4 +40,4 @@ PublicDependencyModuleNames.AddRange(new string[] {
 ### 5. Next Steps
 
 - Explore the [API Reference](Api) to learn about available components and interfaces.
-- Follow the [Basic Setup guide](Guides---Basic-Setup) for a hands-on walkthrough.
+- Follow the [Basic Setup guide](Guides-‐-Basic-Setup) for a hands-on walkthrough.
