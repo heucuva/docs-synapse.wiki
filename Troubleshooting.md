@@ -49,4 +49,4 @@
 **Solutions**:
 1. Reduce `TickRate` in **Project Settings → Plugins → Synapse**.
 2. Decrease `TickInterval` on individual `USynapseComponent` instances.
-3. Use filtered subscriptions to reduce per-event processing overhead (see [Advanced Usage](../guides/advanced-usage.md)).
+3. Use filtered subscriptions to reduce per-event processing overhead (see [Advanced Usage](Guides-‐-Advanced-Usage)).
