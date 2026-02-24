@@ -1,5 +1,3 @@
-# FAQ
-
 ## General
 
 **Q: What versions of Unreal Engine does Synapse support?**
