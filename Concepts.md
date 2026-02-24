@@ -1,5 +1,3 @@
-# Concepts
-
 This page explains the core architecture and terminology used by Synapse.
 
 ## Plugin Architecture
