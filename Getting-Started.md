@@ -22,7 +22,7 @@ Follow the [Installation](Installation) guide to add Synapse to your project.
 
 ### 3. Configure the Plugin
 
-After enabling the plugin, open the Synapse settings under **Edit → Project Settings → Plugins → Synapse** and follow the [Configuration](configuration.md) guide.
+After enabling the plugin, open the Synapse settings under **Edit → Project Settings → Plugins → Synapse** and follow the [Configuration](Configuration) guide.
 
 ### 4. Add Synapse to Your Build
 
