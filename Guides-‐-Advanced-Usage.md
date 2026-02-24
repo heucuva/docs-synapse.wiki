@@ -41,29 +41,6 @@ void AMyActor::OnSynapseEvent(const FSynapseEvent& Event)
 }
 ```
 
-## Network Replication
-
-`USynapseComponent` supports UE5 replication. Mark the component as replicated in your Actor constructor:
-
-```cpp
-AMyActor::AMyActor()
-{
-    bReplicates = true;
-    SynapseComponent = CreateDefaultSubobject<USynapseComponent>(TEXT("SynapseComponent"));
-    SynapseComponent->SetIsReplicated(true);
-}
-```
-
-Events broadcast on the server are automatically forwarded to all connected clients that implement `ISynapseInterface`.
-
-## Tick Rate Tuning
-
-For performance-sensitive scenarios, reduce the component tick interval:
-
-```cpp
-SynapseComponent->TickInterval = 1.0f / 30.0f; // 30 Hz instead of default 60 Hz
-```
-
 ## Debug Logging
 
 Enable verbose Synapse logging at runtime:
