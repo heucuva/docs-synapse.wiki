@@ -1,5 +1,3 @@
-# Basic Setup
-
 This guide walks through adding Synapse to an existing UE5 project step by step.
 
 ## 1. Install and Enable the Plugin
