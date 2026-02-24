@@ -4,4 +4,4 @@ The Synapse wiki contains supplementary information including core concepts, fre
 
 - [Concepts](Concepts) — Core architecture and terminology
 - [FAQ](FAQ) — Frequently asked questions
-- [Troubleshooting](troubleshooting.md) — Common issues and solutions
+- [Troubleshooting](Troubleshooting) — Common issues and solutions
