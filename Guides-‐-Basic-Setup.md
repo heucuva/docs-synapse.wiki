@@ -76,4 +76,4 @@ SynapseComponent->BroadcastEvent(Event);
 
 ## Next Steps
 
-See [Advanced Usage](Guides---Advanced-Usage) for custom event payloads and network replication.
+See [Advanced Usage](Guides-‐-Advanced-Usage) for custom event payloads and network replication.
